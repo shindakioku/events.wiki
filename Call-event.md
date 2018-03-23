@@ -33,4 +33,6 @@ class Listener {
     print(event.data);
   }
 }
+
+main() => event.call('event', positionalArguments: ['Data', 1]);
 ```
