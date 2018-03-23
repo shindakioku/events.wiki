@@ -3,13 +3,13 @@
 If you not set _name_ then name will be setting automatically. Type name - event name.
 
 ```dart
-    event.register(SomeEvent); // name - SomeEvent
-    event.register(SomeEvent, name: 'some_event');
+event.register(SomeEvent); // name - SomeEvent
+event.register(SomeEvent, name: 'some_event');
 ```
 And also you can set _duration_. Duration says to library, what the event should called every 5 seconds.
 
 ```dart
-   event.register(SomeEvent, duration: const Duration(seconds: 3)); // Only seconds.
+event.register(SomeEvent, duration: const Duration(seconds: 3)); // Only seconds.
 ```
 
 With that code __SomeEvent__ will be called every 3 seconds.
