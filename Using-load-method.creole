@@ -2,19 +2,19 @@ Also you can add your events and listeners with help of the one method.
 **load** for using you must give the list with map of your events with listeners.
 
 ```dart
-   var events = [];
-   var event1 = {
-       'event': SomeEvent,
-       'name': 'some_event',
-       'duration': const Duration(seconds: 1),
-       'listeners': [
-           {'callback': (SomeEvent event) => print(1)},
-           {'listener': SomeListener}
-       ]
-   };
-  events.add(event1);
+var events = [];
+var event1 = {
+    'event': SomeEvent,
+    'name': 'some_event',
+    'duration': const Duration(seconds: 1),
+    'listeners': [
+        {'callback': (SomeEvent event) => print(1)},
+        {'listener': SomeListener}
+    ]
+};
+events.add(event1);
 
-  event.load(events);
+event.load(events);
 ```
 
 Of course, you can add only the event and without name.
